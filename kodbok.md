@@ -5,7 +5,7 @@
 ___
 ___
 
-https://barionleg.github.io/kodbok/schwesters_notice.html
+https://barionleg.github.io/kodbok/schwester_notice.html
 
 [![image](https://github.com/user-attachments/assets/107f735e-ddc5-4068-af26-899ab92c1765)
 ](https://barionleg.github.io/kodbok/schwester_notice.html)
