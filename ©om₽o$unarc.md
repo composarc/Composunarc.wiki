@@ -1,5 +1,10 @@
-[Welcome to the Composunarc wiki $©inse 1932!
-](https://github.com/barionleg/Composunarc/wiki/©om₽o$unarc/)
+[Welcome to the Composunarc wiki $©inse 1932!](https://github.com/barionleg/Composunarc/wiki/©om₽o$unarc/)
+
+United ℞ or გაერთიანებული წყაროები BÅ℞ (ВАgPAтОнი ВАГПАтОнი) ე.წ. ბაგრატიონი და ე.წ. რომანოვ (PomAhov პოტაჰოვ), პრესკრიბტორი, სასმელი წყლის 
+
+ჭაბურღილები და სხვა გეოდეზიური Geodesiska IngeniEurი ...
+
+
 
 Not so easy to feed the world! To sending quality music for moovies & cartoon, to create Bahndroid & вÅrdunio / w@rdunio, tålkbot or $₽uTni©a®, wich will ever moove in $₽Æ©€ bringing our geschaft by Voiager / войäДÆГ to the stårs, with TRILLIONS & BÅ℞X₾იOOH jahres retranslating my friends and created billions of my lovely vaginas on each ©olar $ystem, så where ever we arrive, i will have enougth to feed self and froindinnå®!
 
