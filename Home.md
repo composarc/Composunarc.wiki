@@ -1,5 +1,7 @@
 [Welcome to the Composunarc wiki!](https://github.com/composarc/Composunarc/wiki/Home)
 
+[fulltext read here
+](https://github.com/barionleg/Composunarc/wiki)
 
 https://composarc.github.io/Composunarc/index1b0e.html
 
