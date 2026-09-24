@@ -1,4 +1,8 @@
-[Welcome to the Composunarc wiki!](https://github.com/composarc/Composunarc/wiki/Home)
+
+<img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/69c6f354-656f-4f93-a8e5-61f1172a8df3" />
+
+
+[Welcome to the ComPoSunARC wiki!](https://github.com/composarc/Composunarc/wiki/Home)
 
 [fulltext read here
 ](https://github.com/barionleg/Composunarc/wiki)
