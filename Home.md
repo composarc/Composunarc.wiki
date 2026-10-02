@@ -2,6 +2,8 @@
 
 [fulltext read here](https://github.com/barionleg/Composunarc/wiki)
 
+©°ommposarc Dedi©Åted 
+
 <img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/69c6f354-656f-4f93-a8e5-61f1172a8df3" />
 
 <details>
