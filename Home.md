@@ -4,6 +4,10 @@
 
 <img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/69c6f354-656f-4f93-a8e5-61f1172a8df3" />
 
+<details>
+<summary>QUICK SETUP - Standalone Installation</summary>
+<br>
+
 lokalt: E:\Umstwenni_R₽\Voznesenskii_Andrei_Proraby_duha
 
 Два дворца в Ликани:  "Здесь князь пьянел от фортепьяно. Поныне вспоминает сад и замок в накладных румянах его романа аромат."
@@ -14,7 +18,7 @@ _[Andrej Andrejevics Voznyeszenszkij](https://fr.wikipedia.org/wiki/Andreï_Vozn
 
 [Прорабы духа: Прозаические и поэтические произведения. — М.: Советский писатель, 1984. — 496 с.; портр.; 200 000 экз.](https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%B7%D0%BD%D0%B5%D1%81%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9,_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D0%B8%D1%87#:~:text=%D0%9F%D1%80%D0%BE%D1%80%D0%B0%D0%B1%D1%8B%20%D0%B4%D1%83%D1%85%D0%B0%3A%20%D0%9F%D1%80%D0%BE%D0%B7%D0%B0%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%B8%20%D0%BF%D0%BE%D1%8D%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F.%C2%A0%E2%80%94%20%D0%9C.%3A%20%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%2C%201984.%C2%A0%E2%80%94%20496%20%D1%81.%3B%20%D0%BF%D0%BE%D1%80%D1%82%D1%80.%3B%20200%C2%A0000%20%D1%8D%D0%BA%D0%B7.)
 
-
+</details>
 
 on Georgien:
 
