@@ -1,4 +1,4 @@
-[Романов Багратиони linked Lades Music Club of ©еAttleas (Seattle's)](https://en.wikipedia.org/wiki/Ladies_Musical_Club_of_Seattle 1891, year of founding  [Tbilisi State Opera](https://www.opera.ge/eng/home))
+[Романов Багратиони linked Lades Music Club of ©еAttleas (Seattle's)](https://en.wikipedia.org/wiki/Ladies_Musical_Club_of_Seattle 1891, year of founding  [Tbilisi State Opera](https://www.opera.ge/eng/home) building)
 
 [Pyotr Ilyich Tchaikovsky in the United States, 1891](https://classicalmusicguide.com/viewtopic.php?t=22646)
 
