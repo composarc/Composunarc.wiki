@@ -5,7 +5,7 @@
 <img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/69c6f354-656f-4f93-a8e5-61f1172a8df3" />
 
 <details>
-<summary>QUICK SETUP - Standalone Installation</summary>
+<summary>Bit Liric for Collegues (Classic Music Code Composers & Code Producers)</summary>
 <br>
 
 lokalt: E:\Umstwenni_R₽\Voznesenskii_Andrei_Proraby_duha
